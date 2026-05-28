@@ -6,8 +6,7 @@
 export const STEALTH_MODE = false;
 
 // Solana token configuration
-// Replace this with your actual token contract address
-export const TOKEN_ADDRESS = "SOL111111JUSTBUYLOL";
+export const TOKEN_ADDRESS = process.env.NEXT_PUBLIC_TOKEN_ADDRESS || "SOL111111JUSTBUYLOL";
 
 export const TOKEN_NAME = "购买";
 
